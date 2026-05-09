@@ -26,28 +26,47 @@ Edit `.env`:
 
 ```env
 # Required — pick one provider
-LLM_PROVIDER=anthropic
-ANTHROPIC_API_KEY=sk-ant-...
+# LLM_PROVIDER=anthropic
+# ANTHROPIC_API_KEY=sk-ant-...
 
 # Or use OpenAI
 # LLM_PROVIDER=openai
 # OPENAI_API_KEY=sk-...
 
-# Or use local Ollama
-# LLM_PROVIDER=ollama
-# LLM_MODEL=llama3.1
-# OLLAMA_BASE_URL=http://localhost:11434
+# Or use local Ollama (current setup)
+LLM_PROVIDER=ollama
+OLLAMA_BASE_URL=http://localhost:11434
+OLLAMA_TIMEOUT_SECONDS=600
 
 # Embeddings — HuggingFace BERT (no API key needed; model downloads on first use)
 EMBEDDING_PROVIDER=huggingface
 EMBEDDING_MODEL=sentence-transformers/all-MiniLM-L6-v2
 
-# Optional overrides (defaults shown)
-LLM_MODEL=claude-sonnet-4-6
+# Generation model
+LLM_MODEL=llama3.1:8b
+
+# Vector pipeline
 VECTOR_CHUNK_SIZE=512
 VECTOR_CHUNK_OVERLAP=64
 VECTOR_TOP_K=5
+
+# Graph pipeline
+GRAPH_USE_LLM_RELATIONS=true
+GRAPH_TOP_K_EDGES=30
+GRAPH_CONFIDENCE_THRESHOLD=0.6
+GRAPH_MAX_NODES=50
+GRAPH_PAGES_PER_BATCH=1
+
+# Evaluation
 EVAL_FRAMEWORKS=ragas,deepeval
+
+# OCR
+OCR_USE_GPU=true
+OCR_MAX_WORKERS=1
+
+# Debugging
+DEBUG_LOG_CHUNKS=true
+DEBUG_CHUNK_MAX_CHARS=1000
 ```
 
 ---
