@@ -1,0 +1,51 @@
+:root {
+  --bg:            #f7f8fa;
+  --surface:       #ffffff;
+  --surface-alt:   #f9fafb;
+
+  --border:        #e4e6ea;
+  --border-light:  #f0f1f4;
+
+  --text-1:        #0d0f14;
+  --text-2:        #5c6070;
+  --text-3:        #9ba3b4;
+
+  --accent:        #1d4ed8;
+  --accent-faint:  #eff4ff;
+
+  --green:         #15803d;
+  --green-bg:      #f0fdf4;
+  --amber:         #b45309;
+  --amber-bg:      #fffbeb;
+  --red:           #b91c1c;
+  --red-bg:        #fef2f2;
+
+  /* pipeline identity — 3px left-border differentiation */
+  --pipeline-vector: #0d0f14;   /* near-black, same as --text-1 */
+  --pipeline-graph:  #c0c7d4;   /* light gray */
+
+  --radius:        8px;
+  --shadow:        0 1px 3px rgba(0,0,0,.07), 0 1px 2px rgba(0,0,0,.04);
+  --shadow-md:     0 4px 12px rgba(0,0,0,.08), 0 1px 3px rgba(0,0,0,.04);
+
+  --mono:          'JetBrains Mono', 'Fira Code', monospace;
+  --sans:          'Inter', system-ui, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 14px;
+}
+
+body {
+  font-family: var(--sans);
+  background: var(--bg);
+  color: var(--text-1);
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}

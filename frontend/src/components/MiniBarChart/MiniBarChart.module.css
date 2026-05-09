@@ -1,0 +1,20 @@
+.track {
+  height: 3px;
+  background: var(--border);
+  border-radius: 2px;
+  width: 64px;
+}
+
+.fill {
+  height: 3px;
+  border-radius: 2px;
+  transition: width 0.4s ease;
+}
+
+.vector {
+  background: var(--pipeline-vector);
+}
+
+.graph {
+  background: var(--pipeline-graph);
+}

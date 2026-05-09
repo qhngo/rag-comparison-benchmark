@@ -1,0 +1,22 @@
+.closed {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.25s ease;
+}
+
+.open {
+  max-height: 600px;
+  overflow-y: auto;
+  transition: max-height 0.25s ease;
+}
+
+.content {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--text-2);
+  white-space: pre-wrap;
+  padding: 12px 16px;
+  background: var(--surface-alt);
+  border-radius: var(--radius);
+  margin: 0;
+}

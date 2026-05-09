@@ -1,0 +1,41 @@
+.card {
+  display: flex;
+  gap: 0;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  border-radius: var(--radius);
+  padding: 16px 20px;
+}
+
+.tile {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 0 16px;
+  border-left: 3px solid transparent;
+}
+
+.tile:first-child {
+  padding-left: 0;
+}
+
+.tileVector {
+  border-left-color: var(--pipeline-vector);
+}
+
+.tileGraph {
+  border-left-color: var(--pipeline-graph);
+}
+
+.value {
+  font-size: 24px;
+  font-weight: 600;
+  font-family: var(--mono);
+  color: var(--text-1);
+}
+
+.tileLabel {
+  font-size: 12px;
+  color: var(--text-2);
+}

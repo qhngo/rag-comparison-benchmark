@@ -1,0 +1,55 @@
+.zone {
+  border: 1.5px dashed var(--border);
+  background: var(--surface-alt);
+  border-radius: var(--radius);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 48px 32px;
+  gap: 12px;
+  transition: border-color 0.15s, background 0.15s;
+  cursor: default;
+}
+
+.zone.active {
+  border-color: var(--accent);
+  background: var(--accent-faint);
+}
+
+.icon {
+  width: 48px;
+  height: 48px;
+  color: var(--text-3);
+}
+
+.text {
+  font-size: 14px;
+  color: var(--text-2);
+  margin: 0;
+}
+
+.browse {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 6px 14px;
+  font-size: 14px;
+  font-family: var(--sans);
+  color: var(--text-1);
+  cursor: pointer;
+  transition: border-color 0.15s;
+}
+
+.browse:hover {
+  border-color: var(--accent);
+}
+
+.hiddenInput {
+  display: none;
+}
+
+.error {
+  color: var(--red);
+  font-size: 13px;
+  margin: 0;
+}

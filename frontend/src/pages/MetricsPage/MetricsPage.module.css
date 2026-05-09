@@ -1,0 +1,342 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.heading {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text-1);
+  margin: 0;
+}
+
+.context {
+  color: var(--text-2);
+  font-size: 13px;
+  margin: 0;
+}
+
+.context em {
+  color: var(--text-1);
+  font-style: italic;
+}
+
+.error {
+  color: var(--red);
+  font-size: 13px;
+  margin: 0;
+}
+
+.status {
+  color: var(--green);
+  font-size: 13px;
+  margin: 0;
+}
+
+.exportRow {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.exportBtn {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 6px 14px;
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-1);
+  cursor: pointer;
+  transition: background 0.1s ease;
+}
+
+.exportBtn:hover {
+  background: var(--surface-alt);
+}
+
+.exportBtn:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.cancelBtn {
+  border: 1px solid var(--red, #d93025);
+  background: transparent;
+  color: var(--red, #d93025);
+  border-radius: var(--radius);
+  padding: 6px 14px;
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.1s ease;
+}
+
+.cancelBtn:hover {
+  background: var(--red-bg, #fce8e6);
+}
+
+.cancelBtn:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.rerunBtn {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  border-radius: var(--radius);
+  padding: 6px 14px;
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-2);
+  cursor: pointer;
+  transition: background 0.1s ease;
+}
+
+.rerunBtn:hover {
+  background: var(--surface-alt);
+  color: var(--text-1);
+}
+
+.hiddenLink {
+  display: none;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.subheading {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-1);
+  margin: 0;
+}
+
+.documentList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.documentItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text-1);
+  font-size: 13px;
+  padding: 5px 6px 5px 10px;
+}
+
+.documentName {
+  overflow-wrap: anywhere;
+}
+
+.deleteBtn {
+  border: 1px solid var(--border);
+  border-radius: calc(var(--radius) - 2px);
+  background: var(--surface-alt);
+  color: var(--red);
+  cursor: pointer;
+  font-family: var(--sans);
+  font-size: 12px;
+  padding: 3px 7px;
+}
+
+.deleteBtn:hover {
+  background: var(--red-bg);
+}
+
+.deleteBtn:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+/* Multi-document dropdown */
+.docDropdown {
+  position: relative;
+  display: inline-block;
+}
+
+.docDropdownTrigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--text-1);
+  cursor: pointer;
+  font-family: var(--sans);
+  font-size: 13px;
+  padding: 5px 10px;
+}
+
+.docDropdownTrigger:hover {
+  background: var(--surface-alt);
+}
+
+.docDropdownCaret {
+  font-size: 10px;
+  opacity: 0.5;
+}
+
+.docDropdownPanel {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  z-index: 100;
+  min-width: 320px;
+  max-width: 520px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.docSearchInput {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  border: none;
+  border-bottom: 1px solid var(--border);
+  border-radius: var(--radius) var(--radius) 0 0;
+  background: var(--surface);
+  color: var(--text-1);
+  font-family: var(--sans);
+  font-size: 13px;
+  padding: 8px 10px;
+  outline: none;
+}
+
+.docSearchInput:focus {
+  background: var(--surface-alt);
+}
+
+.docDropdownList {
+  list-style: none;
+  margin: 0;
+  padding: 4px 0;
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+.docDropdownItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 13px;
+  padding: 6px 10px;
+}
+
+.docDropdownItem:hover {
+  background: var(--surface-alt);
+}
+
+.docDropdownEmpty {
+  font-size: 13px;
+  color: var(--text-2);
+  padding: 8px 10px;
+}
+
+.tableWrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.answerTable {
+  width: 100%;
+  min-width: 980px;
+  border-collapse: collapse;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  font-size: 13px;
+}
+
+.answerTable th {
+  color: var(--text-2);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  padding: 10px 12px;
+  text-align: left;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--border);
+  background: var(--surface-alt);
+}
+
+.answerTable td {
+  color: var(--text-1);
+  line-height: 1.5;
+  padding: 12px;
+  vertical-align: top;
+  border-top: 1px solid var(--border-light);
+}
+
+.answerTable th,
+.answerTable td {
+  width: 25%;
+}
+
+.progressLog {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-family: var(--mono, monospace);
+  font-size: 12px;
+  color: var(--text-2);
+  padding: 10px 14px;
+  max-height: 180px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.logLine {
+  line-height: 1.6;
+  white-space: pre-wrap;
+  color: var(--text-2);
+}
+
+.logLineCurrent {
+  color: var(--text-1);
+}
+
+.logElapsed {
+  opacity: 0.5;
+  font-size: 0.85em;
+}
+
+.logQuestion {
+  opacity: 0.7;
+  font-style: italic;
+}
+
+.empty,
+.emptyCell {
+  color: var(--text-2);
+  font-size: 13px;
+}
+
+.empty {
+  margin: 0;
+}
+
+.emptyCell {
+  text-align: center;
+}

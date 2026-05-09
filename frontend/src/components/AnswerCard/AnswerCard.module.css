@@ -1,0 +1,97 @@
+.card {
+  box-shadow: var(--shadow-md);
+  border-radius: var(--radius);
+  background: var(--surface);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.stripe {
+  height: 3px;
+}
+
+.vector .stripe {
+  background: var(--pipeline-vector);
+}
+
+.graph .stripe {
+  background: var(--pipeline-graph);
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+}
+
+.pipelineLabel {
+  font-weight: 600;
+  color: var(--text-1);
+  font-size: 14px;
+}
+
+.latencyChip {
+  font-family: var(--mono);
+  font-size: 12px;
+  background: var(--surface-alt);
+  padding: 2px 8px;
+  border-radius: 4px;
+  color: var(--text-2);
+}
+
+.body {
+  padding: 0 16px 12px;
+}
+
+.answer {
+  color: var(--text-1);
+  line-height: 1.6;
+  margin: 0;
+  font-size: 14px;
+}
+
+.expanderRow {
+  padding: 0 16px 12px;
+}
+
+.expanderBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--text-2);
+  font-size: 12px;
+  font-family: var(--sans);
+  padding: 0;
+}
+
+.expanderBtn:hover {
+  color: var(--text-1);
+}
+
+.chevron {
+  transition: transform 0.2s ease;
+}
+
+.chevronOpen {
+  transform: rotate(180deg);
+}
+
+@keyframes cardIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.cardIn {
+  animation: cardIn 0.3s ease forwards;
+}
